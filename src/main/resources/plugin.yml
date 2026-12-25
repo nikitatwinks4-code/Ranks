@@ -1,0 +1,10 @@
+name: Ranks
+version: 1.0
+main: me.mrfoxy.ranks.RanksPlugin
+api-version: 1.16
+commands:
+  setrank:
+    description: Выдать красивый префикс игроку
+    usage: /setrank <ник> <привилегия> <цвет>
+    permission: ranks.setrank
+    
